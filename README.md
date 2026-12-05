@@ -1,5 +1,7 @@
 # part11-log-checker-js
 
+[![ci](https://github.com/andrew-myers-collab/part11-log-checker-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/part11-log-checker-js/actions/workflows/ci.yml)
+
 ## Problem
 
 Quality, validation, and data integrity reviewers read audit trail and electronic signature exports by eye, and gaps are easy to miss: a change with no reason, a gap in the sequence numbers, a clock that runs backward, a generic account that edits records, or a record changed after it was signed. `p11lint` reads these exports as CSV files and lists such gaps by rule ID, in the style of the 21 CFR Part 11 controls. It reads files only and changes no data.
