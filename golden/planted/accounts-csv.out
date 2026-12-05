@@ -1,0 +1,10 @@
+user_id,display_name,account_type,active_from,active_to,create,modify,delete,sign,login,logout,failed_login,view,rules
+u.demo02,Demo User Two,named,2025-01-06,,0,7,0,10,9,9,0,0,
+u.demo03,Demo User Three,named,2025-01-06,,0,0,0,8,7,7,0,2,
+u.demo05,Demo User Five,named,2025-03-03,,4,8,1,4,9,9,5,0,ACC005
+u.demo07,Demo User Seven,named,2025-05-12,,4,16,0,3,8,8,0,0,
+u.demo08,Demo User Eight,named,2025-09-01,,4,16,0,4,8,8,0,1,ACC003
+admin01,Demo Admin Account,generic,2024-06-01,,0,1,0,0,1,1,0,0,ACC002
+svc-demo,Demo Interface Service,service,2024-06-01,,0,0,0,0,0,0,0,16,
+u.demo09,Demo User Nine,named,2025-01-06,2026-02-15,0,0,0,0,0,0,0,1,ACC004
+u.demo99,,(not in list),,,0,0,0,0,0,0,0,1,ACC001

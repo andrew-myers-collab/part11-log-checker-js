@@ -1,0 +1,9 @@
+History BR-DEMO-0007
+  1154 2026-03-18T08:19 u.demo07 create (v1)
+  1155 2026-03-18T08:48 u.demo07 modify fill_weight (empty) -> 10.2 (v2)
+  1157 2026-03-18T10:22 u.demo07 modify fill_weight 10.2 -> 10.4 (v3)
+  1162 2026-03-18T11:20 u.demo02 sign (v3)
+  ---- 2026-03-18T11:20 SIGN approval by Demo User Two (v3)
+  1179 2026-03-23T08:02 svc-demo view (v3)
+  1186 2026-03-24T09:16 u.demo07 modify lot_number (empty) -> LOT-DEMO-707 (v4)
+  1200 2026-03-30T09:44 svc-demo view (v4)

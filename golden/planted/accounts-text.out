@@ -1,0 +1,16 @@
+Accounts: 9 (8 in the user list); rules ACC001-ACC005
+  u.demo02   named         modify=7 sign=10 login=9 logout=9
+  u.demo03   named         sign=8 login=7 logout=7 view=2
+  u.demo05   named         create=4 modify=8 delete=1 sign=4 login=9 logout=9 failed_login=5  [ACC005]
+  u.demo07   named         create=4 modify=16 sign=3 login=8 logout=8
+  u.demo08   named         create=4 modify=16 sign=4 login=8 logout=8 view=1  [ACC003]
+  admin01    generic       modify=1 login=1 logout=1  [ACC002]
+  svc-demo   service       view=16
+  u.demo09   named         view=1  [ACC004]
+  u.demo99   (not in list) view=1  [ACC001]
+audit.csv:20: ACC003 WARN u.demo08 is on WS-DEMO-08 and WS-DEMO-02 at the same time for 30 min from 2026-03-04T09:00
+audit.csv:35: ACC002 ERROR generic account admin01 does modify on BR-DEMO-0002
+audit.csv:54: ACC001 ERROR user u.demo99 is not in the user list
+audit.csv:77: ACC004 ERROR u.demo09 acts on 2026-03-10, after active_to 2026-02-15
+audit.csv:92: ACC005 WARN 5 failed logins for u.demo05 within 10 min
+3 errors, 2 warnings

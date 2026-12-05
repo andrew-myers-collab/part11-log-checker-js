@@ -1,0 +1,6 @@
+seq,timestamp,user_id,workstation,action,record_type,record_id,field,old_value,new_value,reason
+1,2026-03-02T08:00:00-05:00,u.clean01,WS-CLEAN-01,login,,,,,,r
+2,2026-03-02T08:01:00-05:00,u.clean01,WS-CLEAN-01,create,batch_record,BR-CLEAN-0001,,,,r
+3,2026-03-02T08:02:00-05:00,u.clean01,WS-CLEAN-01,modify,batch_record,BR-CLEAN-0001,fill_weight,,10.2,initial entry
+4,2026-03-02T08:05:00-05:00,u.clean02,WS-CLEAN-02,sign,batch_record,BR-CLEAN-0001,,,,r
+5,2026-03-02T08:10:00-05:00,u.clean01,WS-CLEAN-01,logout,,,,,,r

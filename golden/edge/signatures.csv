@@ -1,0 +1,6 @@
+﻿sig_id,timestamp,user_id,printed_name,meaning,record_type,record_id,record_version
+SIG-EDGE-001,2026-03-02T13:40:05Z,u.edge02,Edge  User   Two,approval,batch_record,BR-EDGE-0001,4
+SIG-EDGE-002,2026-03-02T13:41:00Z,u.edge02,Zoë Édge,review,batch_record,BR-EDGE-0001,4
+SIG-EDGE-003,not a time,u.edge01,Edge User One,witness,batch_record,BR-EDGE-0001,abc
+SIG-EDGE-004,,u.edge01,Edge User One,authorship,batch_record,BR-EDGE-0001,2
+SIG-EDGE-005,2026-03-02T15:00:00Z,u.edge09,Edge User One,authorship,batch_record,BR-EDGE-0099,1

@@ -1,0 +1,14 @@
+{
+  "reason_required": [
+    "delete"
+  ],
+  "failed_login_burst": [
+    3,
+    10
+  ],
+  "clock_tolerance_s": 900,
+  "segregate_meanings": [],
+  "generic_patterns": [
+    "^svc"
+  ]
+}

@@ -1,0 +1,2 @@
+sig_id,timestamp,user_id,printed_name,meaning,record_type,record_id,record_version
+SIG-CLEAN-001,2026-03-02T08:05:10-05:00,u.clean02,Clean User Two,approval,batch_record,BR-CLEAN-0001,2

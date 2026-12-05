@@ -1,0 +1,3 @@
+file,row,rule,severity,message
+-,0,SKIP,INFO,ACC001-ACC005 skipped: no --users file
+-,0,SKIP,INFO,SIG001-SIG008 skipped: no --signatures file

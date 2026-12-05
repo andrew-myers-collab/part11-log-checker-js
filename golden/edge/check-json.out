@@ -1,0 +1,243 @@
+{
+  "findings": [
+    {
+      "file": "audit.csv",
+      "row": 2,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 3,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 4,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 5,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 5,
+      "rule": "LOG012",
+      "severity": "WARN",
+      "message": "timestamp is 5 min earlier than seq 4 (clock went back)"
+    },
+    {
+      "file": "audit.csv",
+      "row": 6,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge02 acts on 2026-03-02, before active_from 2026-03-03"
+    },
+    {
+      "file": "audit.csv",
+      "row": 7,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 7,
+      "rule": "LOG012",
+      "severity": "WARN",
+      "message": "timestamp is 10 min earlier than seq 6 (clock went back)"
+    },
+    {
+      "file": "audit.csv",
+      "row": 8,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 8,
+      "rule": "LOG001",
+      "severity": "ERROR",
+      "message": "seq '8x' is not an integer"
+    },
+    {
+      "file": "audit.csv",
+      "row": 9,
+      "rule": "LOG002",
+      "severity": "ERROR",
+      "message": "timestamp '2026-03-02T14:00:00' is not ISO 8601 with a UTC offset"
+    },
+    {
+      "file": "audit.csv",
+      "row": 9,
+      "rule": "LOG010",
+      "severity": "ERROR",
+      "message": "seq gap: 8 missing"
+    },
+    {
+      "file": "audit.csv",
+      "row": 10,
+      "rule": "ACC001",
+      "severity": "ERROR",
+      "message": "user user12 is not in the user list"
+    },
+    {
+      "file": "audit.csv",
+      "row": 10,
+      "rule": "ACC002",
+      "severity": "ERROR",
+      "message": "generic account user12 does modify on BR-EDGE-0001"
+    },
+    {
+      "file": "audit.csv",
+      "row": 10,
+      "rule": "LOG021",
+      "severity": "ERROR",
+      "message": "modify of BR-EDGE-0001.fill_weight has no reason"
+    },
+    {
+      "file": "audit.csv",
+      "row": 10,
+      "rule": "LOG022",
+      "severity": "WARN",
+      "message": "BR-EDGE-0001.fill_weight old value '10.9' does not match the last new value '10,5' at seq 3; an entry may be missing"
+    },
+    {
+      "file": "audit.csv",
+      "row": 11,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 11,
+      "rule": "LOG003",
+      "severity": "ERROR",
+      "message": "unknown action 'approve'"
+    },
+    {
+      "file": "audit.csv",
+      "row": 12,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 13,
+      "rule": "ACC003",
+      "severity": "WARN",
+      "message": "u.edge03 is on WS-EDGE-A and WS-EDGE-B at the same time for 6 min from 2026-03-02T10:23"
+    },
+    {
+      "file": "audit.csv",
+      "row": 13,
+      "rule": "LOG012",
+      "severity": "WARN",
+      "message": "timestamp is 226 min earlier than seq 12 (clock went back)"
+    },
+    {
+      "file": "audit.csv",
+      "row": 14,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge02 acts on 2026-03-02, before active_from 2026-03-03"
+    },
+    {
+      "file": "audit.csv",
+      "row": 14,
+      "rule": "LOG013",
+      "severity": "ERROR",
+      "message": "delete of BR-EDGE-0002 before its create"
+    },
+    {
+      "file": "audit.csv",
+      "row": 15,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 15,
+      "rule": "LOG001",
+      "severity": "ERROR",
+      "message": "empty required cell(s): action"
+    },
+    {
+      "file": "signatures.csv",
+      "row": 2,
+      "rule": "SIG007",
+      "severity": "ERROR",
+      "message": "u.edge02 signs as 'Zo\u00eb \u00c9dge' and as 'Edge User Two'"
+    },
+    {
+      "file": "signatures.csv",
+      "row": 3,
+      "rule": "SIG001",
+      "severity": "ERROR",
+      "message": "signature SIG-EDGE-003 record_version 'abc' is not an integer"
+    },
+    {
+      "file": "signatures.csv",
+      "row": 3,
+      "rule": "SIG001",
+      "severity": "ERROR",
+      "message": "signature SIG-EDGE-003 timestamp 'not a time' is not ISO 8601 with a UTC offset"
+    },
+    {
+      "file": "signatures.csv",
+      "row": 3,
+      "rule": "SIG002",
+      "severity": "ERROR",
+      "message": "meaning 'witness' is not in the profile meanings"
+    },
+    {
+      "file": "signatures.csv",
+      "row": 4,
+      "rule": "SIG001",
+      "severity": "ERROR",
+      "message": "signature SIG-EDGE-004 has empty timestamp"
+    },
+    {
+      "file": "signatures.csv",
+      "row": 5,
+      "rule": "SIG005",
+      "severity": "WARN",
+      "message": "no sign event by u.edge09 on BR-EDGE-0099 within 60 s of signature SIG-EDGE-005"
+    },
+    {
+      "file": "signatures.csv",
+      "row": 5,
+      "rule": "SIG007",
+      "severity": "ERROR",
+      "message": "printed name 'Edge User One' is used by u.edge01 and u.edge09"
+    },
+    {
+      "file": "signatures.csv",
+      "row": 5,
+      "rule": "SIG008",
+      "severity": "ERROR",
+      "message": "BR-EDGE-0099 signed at v1, but the audit trail shows only up to v0"
+    }
+  ],
+  "summary": {
+    "events": 15,
+    "signatures": 5,
+    "accounts": 3,
+    "errors": 27,
+    "warnings": 6,
+    "skipped": []
+  }
+}

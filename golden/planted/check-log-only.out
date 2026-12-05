@@ -1,0 +1,12 @@
+Audit trail: 200 events
+-:0: SKIP INFO ACC001-ACC005 skipped: no --users file
+-:0: SKIP INFO SIG001-SIG008 skipped: no --signatures file
+audit.csv:51: LOG021 ERROR modify of BR-DEMO-0003.fill_weight has no reason
+audit.csv:100: LOG010 ERROR seq gap: 1100-1102 missing
+audit.csv:110: LOG013 ERROR view of DEV-DEMO-0003 before its create
+audit.csv:113: LOG020 WARN modify of BR-DEMO-0005.lot_number does not change the value ('LOT-DEMO-705')
+audit.csv:129: LOG022 WARN BR-DEMO-0006.fill_weight old value '10.4' does not match the last new value '10.6' at seq 1127; an entry may be missing
+audit.csv:143: LOG011 ERROR duplicate seq 1145 (first at row 142)
+audit.csv:175: LOG014 ERROR modify of DEV-DEMO-0004 after its delete at seq 1174
+audit.csv:193: LOG012 WARN timestamp is 10 min earlier than seq 1194 (clock went back)
+5 errors, 3 warnings

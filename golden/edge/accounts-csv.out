@@ -1,0 +1,5 @@
+user_id,display_name,account_type,active_from,active_to,create,modify,delete,sign,login,logout,failed_login,view,rules
+u.edge01,Edge User One Again,named,2025-01-01,2026-03-01,1,2,0,0,0,0,0,5,ACC004
+u.edge02,Edge User Two,named,2026-03-03,,0,0,1,1,0,0,0,0,ACC004
+u.edge03,Edge User Three,named,2025-01-01,,0,0,0,0,1,0,0,1,ACC003
+user12,,(not in list),,,0,1,0,0,0,0,0,0,ACC001 ACC002

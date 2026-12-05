@@ -1,0 +1,167 @@
+[
+  {
+    "name": "check-text",
+    "args": [
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-json",
+    "args": [
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--users",
+      "@users.csv",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-csv",
+    "args": [
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--users",
+      "@users.csv",
+      "--format",
+      "csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "history-text",
+    "args": [
+      "history",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--record",
+      "BR-EDGE-0001"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "history-json",
+    "args": [
+      "history",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--record",
+      "BR-EDGE-0001",
+      "--format",
+      "json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "history-csv",
+    "args": [
+      "history",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--record",
+      "BR-EDGE-0001",
+      "--format",
+      "csv"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "accounts-text",
+    "args": [
+      "accounts",
+      "--audit",
+      "@audit.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "accounts-json",
+    "args": [
+      "accounts",
+      "--audit",
+      "@audit.csv",
+      "--users",
+      "@users.csv",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "accounts-csv",
+    "args": [
+      "accounts",
+      "--audit",
+      "@audit.csv",
+      "--users",
+      "@users.csv",
+      "--format",
+      "csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "error-bad-date",
+    "args": [
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--users",
+      "@users_bad_date.csv"
+    ],
+    "exit": 2
+  },
+  {
+    "name": "error-empty-file",
+    "args": [
+      "check",
+      "--audit",
+      "@empty.csv"
+    ],
+    "exit": 2
+  },
+  {
+    "name": "error-bad-profile",
+    "args": [
+      "--profile",
+      "@profile_bad.json",
+      "check",
+      "--audit",
+      "@audit.csv"
+    ],
+    "exit": 2
+  },
+  {
+    "name": "error-unknown-record",
+    "args": [
+      "history",
+      "--audit",
+      "@audit.csv",
+      "--record",
+      "NOPE-1"
+    ],
+    "exit": 2
+  }
+]

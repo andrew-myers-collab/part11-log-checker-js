@@ -1,0 +1,154 @@
+[
+  {
+    "name": "check-text",
+    "args": [
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-json",
+    "args": [
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--users",
+      "@users.csv",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-csv",
+    "args": [
+      "--format",
+      "csv",
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-log-only",
+    "args": [
+      "check",
+      "--audit",
+      "@audit.csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-profile",
+    "args": [
+      "--profile",
+      "@profile.json",
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "history-text",
+    "args": [
+      "history",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--record",
+      "BR-DEMO-0007"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "history-json",
+    "args": [
+      "history",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--record",
+      "BR-DEMO-0004",
+      "--format",
+      "json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "history-csv",
+    "args": [
+      "history",
+      "--audit",
+      "@audit.csv",
+      "--record",
+      "DEV-DEMO-0002",
+      "--format",
+      "csv"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "accounts-text",
+    "args": [
+      "accounts",
+      "--audit",
+      "@audit.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "accounts-json",
+    "args": [
+      "--format",
+      "json",
+      "accounts",
+      "--audit",
+      "@audit.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "accounts-csv",
+    "args": [
+      "accounts",
+      "--audit",
+      "@audit.csv",
+      "--users",
+      "@users.csv",
+      "--format",
+      "csv"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "demo",
+    "args": [
+      "demo"
+    ],
+    "exit": 0
+  }
+]

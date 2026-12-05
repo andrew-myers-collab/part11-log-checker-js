@@ -1,0 +1,20 @@
+Accounts: 4 (3 in the user list); rules ACC001-ACC005
+  u.edge01   named         create=1 modify=2 view=5  [ACC004]
+  u.edge02   named         delete=1 sign=1  [ACC004]
+  u.edge03   named         login=1 view=1  [ACC003]
+  user12     (not in list) modify=1  [ACC001 ACC002]
+audit.csv:2: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:3: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:4: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:5: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:6: ACC004 ERROR u.edge02 acts on 2026-03-02, before active_from 2026-03-03
+audit.csv:7: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:8: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:10: ACC001 ERROR user user12 is not in the user list
+audit.csv:10: ACC002 ERROR generic account user12 does modify on BR-EDGE-0001
+audit.csv:11: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:12: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:13: ACC003 WARN u.edge03 is on WS-EDGE-A and WS-EDGE-B at the same time for 6 min from 2026-03-02T10:23
+audit.csv:14: ACC004 ERROR u.edge02 acts on 2026-03-02, before active_from 2026-03-03
+audit.csv:15: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+13 errors, 1 warnings

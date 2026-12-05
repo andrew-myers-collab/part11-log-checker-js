@@ -1,0 +1,65 @@
+[
+  {
+    "name": "check-text",
+    "args": [
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check-json",
+    "args": [
+      "--format",
+      "json",
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check-csv",
+    "args": [
+      "check",
+      "--audit",
+      "@audit.csv",
+      "--format",
+      "csv"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "history-text",
+    "args": [
+      "history",
+      "--audit",
+      "@audit.csv",
+      "--signatures",
+      "@signatures.csv",
+      "--record",
+      "BR-CLEAN-0001"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "accounts-text",
+    "args": [
+      "accounts",
+      "--audit",
+      "@audit.csv",
+      "--users",
+      "@users.csv"
+    ],
+    "exit": 0
+  }
+]

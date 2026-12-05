@@ -1,0 +1,35 @@
+Audit trail: 15 events, 5 signatures, 3 accounts
+audit.csv:2: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:3: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:4: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:5: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:5: LOG012 WARN timestamp is 5 min earlier than seq 4 (clock went back)
+audit.csv:6: ACC004 ERROR u.edge02 acts on 2026-03-02, before active_from 2026-03-03
+audit.csv:7: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:7: LOG012 WARN timestamp is 10 min earlier than seq 6 (clock went back)
+audit.csv:8: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:8: LOG001 ERROR seq '8x' is not an integer
+audit.csv:9: LOG002 ERROR timestamp '2026-03-02T14:00:00' is not ISO 8601 with a UTC offset
+audit.csv:9: LOG010 ERROR seq gap: 8 missing
+audit.csv:10: ACC001 ERROR user user12 is not in the user list
+audit.csv:10: ACC002 ERROR generic account user12 does modify on BR-EDGE-0001
+audit.csv:10: LOG021 ERROR modify of BR-EDGE-0001.fill_weight has no reason
+audit.csv:10: LOG022 WARN BR-EDGE-0001.fill_weight old value '10.9' does not match the last new value '10,5' at seq 3; an entry may be missing
+audit.csv:11: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:11: LOG003 ERROR unknown action 'approve'
+audit.csv:12: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:13: ACC003 WARN u.edge03 is on WS-EDGE-A and WS-EDGE-B at the same time for 6 min from 2026-03-02T10:23
+audit.csv:13: LOG012 WARN timestamp is 226 min earlier than seq 12 (clock went back)
+audit.csv:14: ACC004 ERROR u.edge02 acts on 2026-03-02, before active_from 2026-03-03
+audit.csv:14: LOG013 ERROR delete of BR-EDGE-0002 before its create
+audit.csv:15: ACC004 ERROR u.edge01 acts on 2026-03-02, after active_to 2026-03-01
+audit.csv:15: LOG001 ERROR empty required cell(s): action
+signatures.csv:2: SIG007 ERROR u.edge02 signs as 'Zoë Édge' and as 'Edge User Two'
+signatures.csv:3: SIG001 ERROR signature SIG-EDGE-003 record_version 'abc' is not an integer
+signatures.csv:3: SIG001 ERROR signature SIG-EDGE-003 timestamp 'not a time' is not ISO 8601 with a UTC offset
+signatures.csv:3: SIG002 ERROR meaning 'witness' is not in the profile meanings
+signatures.csv:4: SIG001 ERROR signature SIG-EDGE-004 has empty timestamp
+signatures.csv:5: SIG005 WARN no sign event by u.edge09 on BR-EDGE-0099 within 60 s of signature SIG-EDGE-005
+signatures.csv:5: SIG007 ERROR printed name 'Edge User One' is used by u.edge01 and u.edge09
+signatures.csv:5: SIG008 ERROR BR-EDGE-0099 signed at v1, but the audit trail shows only up to v0
+27 errors, 6 warnings

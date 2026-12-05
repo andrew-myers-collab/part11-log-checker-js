@@ -1,0 +1,3 @@
+user_id,display_name,account_type,active_from,active_to
+u.clean01,Clean User One,named,2025-01-01,
+u.clean02,Clean User Two,named,2025-01-01,

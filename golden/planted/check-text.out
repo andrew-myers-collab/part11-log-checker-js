@@ -1,0 +1,21 @@
+Audit trail: 200 events, 30 signatures, 8 accounts
+audit.csv:20: ACC003 WARN u.demo08 is on WS-DEMO-08 and WS-DEMO-02 at the same time for 30 min from 2026-03-04T09:00
+audit.csv:35: ACC002 ERROR generic account admin01 does modify on BR-DEMO-0002
+audit.csv:51: LOG021 ERROR modify of BR-DEMO-0003.fill_weight has no reason
+audit.csv:54: ACC001 ERROR user u.demo99 is not in the user list
+audit.csv:77: ACC004 ERROR u.demo09 acts on 2026-03-10, after active_to 2026-02-15
+audit.csv:92: ACC005 WARN 5 failed logins for u.demo05 within 10 min
+audit.csv:100: LOG010 ERROR seq gap: 1100-1102 missing
+audit.csv:108: SIG004 ERROR BR-DEMO-0004 status -> released at seq 1111 without a review signature on v5
+audit.csv:110: LOG013 ERROR view of DEV-DEMO-0003 before its create
+audit.csv:113: LOG020 WARN modify of BR-DEMO-0005.lot_number does not change the value ('LOT-DEMO-705')
+audit.csv:129: LOG022 WARN BR-DEMO-0006.fill_weight old value '10.4' does not match the last new value '10.6' at seq 1127; an entry may be missing
+audit.csv:143: LOG011 ERROR duplicate seq 1145 (first at row 142)
+audit.csv:175: LOG014 ERROR modify of DEV-DEMO-0004 after its delete at seq 1174
+audit.csv:193: LOG012 WARN timestamp is 10 min earlier than seq 1194 (clock went back)
+signatures.csv:6: SIG006 WARN u.demo05 signs both authorship and approval on DEV-DEMO-0001
+signatures.csv:15: SIG005 WARN no sign event by u.demo03 on DEV-DEMO-0002 within 60 s of signature SIG-DEMO-015
+signatures.csv:24: SIG001 ERROR signature SIG-DEMO-024 has empty printed_name
+signatures.csv:26: SIG003 ERROR BR-DEMO-0007 signed at v3 (approval), modified to v4 at seq 1186
+signatures.csv:30: SIG007 ERROR u.demo02 signs as 'D. User Two' and as 'Demo User Two'
+12 errors, 7 warnings

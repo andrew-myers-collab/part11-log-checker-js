@@ -1,0 +1,190 @@
+{
+  "accounts": [
+    {
+      "user_id": "u.edge01",
+      "display_name": "Edge User One Again",
+      "account_type": "named",
+      "active_from": "2025-01-01",
+      "active_to": "2026-03-01",
+      "counts": {
+        "create": 1,
+        "modify": 2,
+        "delete": 0,
+        "sign": 0,
+        "login": 0,
+        "logout": 0,
+        "failed_login": 0,
+        "view": 5
+      },
+      "rules": [
+        "ACC004"
+      ]
+    },
+    {
+      "user_id": "u.edge02",
+      "display_name": "Edge User Two",
+      "account_type": "named",
+      "active_from": "2026-03-03",
+      "active_to": "",
+      "counts": {
+        "create": 0,
+        "modify": 0,
+        "delete": 1,
+        "sign": 1,
+        "login": 0,
+        "logout": 0,
+        "failed_login": 0,
+        "view": 0
+      },
+      "rules": [
+        "ACC004"
+      ]
+    },
+    {
+      "user_id": "u.edge03",
+      "display_name": "Edge User Three",
+      "account_type": "named",
+      "active_from": "2025-01-01",
+      "active_to": "",
+      "counts": {
+        "create": 0,
+        "modify": 0,
+        "delete": 0,
+        "sign": 0,
+        "login": 1,
+        "logout": 0,
+        "failed_login": 0,
+        "view": 1
+      },
+      "rules": [
+        "ACC003"
+      ]
+    },
+    {
+      "user_id": "user12",
+      "display_name": "",
+      "account_type": "(not in list)",
+      "active_from": "",
+      "active_to": "",
+      "counts": {
+        "create": 0,
+        "modify": 1,
+        "delete": 0,
+        "sign": 0,
+        "login": 0,
+        "logout": 0,
+        "failed_login": 0,
+        "view": 0
+      },
+      "rules": [
+        "ACC001",
+        "ACC002"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "file": "audit.csv",
+      "row": 2,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 3,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 4,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 5,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 6,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge02 acts on 2026-03-02, before active_from 2026-03-03"
+    },
+    {
+      "file": "audit.csv",
+      "row": 7,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 8,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 10,
+      "rule": "ACC001",
+      "severity": "ERROR",
+      "message": "user user12 is not in the user list"
+    },
+    {
+      "file": "audit.csv",
+      "row": 10,
+      "rule": "ACC002",
+      "severity": "ERROR",
+      "message": "generic account user12 does modify on BR-EDGE-0001"
+    },
+    {
+      "file": "audit.csv",
+      "row": 11,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 12,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    },
+    {
+      "file": "audit.csv",
+      "row": 13,
+      "rule": "ACC003",
+      "severity": "WARN",
+      "message": "u.edge03 is on WS-EDGE-A and WS-EDGE-B at the same time for 6 min from 2026-03-02T10:23"
+    },
+    {
+      "file": "audit.csv",
+      "row": 14,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge02 acts on 2026-03-02, before active_from 2026-03-03"
+    },
+    {
+      "file": "audit.csv",
+      "row": 15,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.edge01 acts on 2026-03-02, after active_to 2026-03-01"
+    }
+  ],
+  "summary": {
+    "errors": 13,
+    "warnings": 1,
+    "skipped": []
+  }
+}

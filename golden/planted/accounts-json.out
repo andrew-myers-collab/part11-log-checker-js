@@ -1,0 +1,218 @@
+{
+  "accounts": [
+    {
+      "user_id": "u.demo02",
+      "display_name": "Demo User Two",
+      "account_type": "named",
+      "active_from": "2025-01-06",
+      "active_to": "",
+      "counts": {
+        "create": 0,
+        "modify": 7,
+        "delete": 0,
+        "sign": 10,
+        "login": 9,
+        "logout": 9,
+        "failed_login": 0,
+        "view": 0
+      },
+      "rules": []
+    },
+    {
+      "user_id": "u.demo03",
+      "display_name": "Demo User Three",
+      "account_type": "named",
+      "active_from": "2025-01-06",
+      "active_to": "",
+      "counts": {
+        "create": 0,
+        "modify": 0,
+        "delete": 0,
+        "sign": 8,
+        "login": 7,
+        "logout": 7,
+        "failed_login": 0,
+        "view": 2
+      },
+      "rules": []
+    },
+    {
+      "user_id": "u.demo05",
+      "display_name": "Demo User Five",
+      "account_type": "named",
+      "active_from": "2025-03-03",
+      "active_to": "",
+      "counts": {
+        "create": 4,
+        "modify": 8,
+        "delete": 1,
+        "sign": 4,
+        "login": 9,
+        "logout": 9,
+        "failed_login": 5,
+        "view": 0
+      },
+      "rules": [
+        "ACC005"
+      ]
+    },
+    {
+      "user_id": "u.demo07",
+      "display_name": "Demo User Seven",
+      "account_type": "named",
+      "active_from": "2025-05-12",
+      "active_to": "",
+      "counts": {
+        "create": 4,
+        "modify": 16,
+        "delete": 0,
+        "sign": 3,
+        "login": 8,
+        "logout": 8,
+        "failed_login": 0,
+        "view": 0
+      },
+      "rules": []
+    },
+    {
+      "user_id": "u.demo08",
+      "display_name": "Demo User Eight",
+      "account_type": "named",
+      "active_from": "2025-09-01",
+      "active_to": "",
+      "counts": {
+        "create": 4,
+        "modify": 16,
+        "delete": 0,
+        "sign": 4,
+        "login": 8,
+        "logout": 8,
+        "failed_login": 0,
+        "view": 1
+      },
+      "rules": [
+        "ACC003"
+      ]
+    },
+    {
+      "user_id": "admin01",
+      "display_name": "Demo Admin Account",
+      "account_type": "generic",
+      "active_from": "2024-06-01",
+      "active_to": "",
+      "counts": {
+        "create": 0,
+        "modify": 1,
+        "delete": 0,
+        "sign": 0,
+        "login": 1,
+        "logout": 1,
+        "failed_login": 0,
+        "view": 0
+      },
+      "rules": [
+        "ACC002"
+      ]
+    },
+    {
+      "user_id": "svc-demo",
+      "display_name": "Demo Interface Service",
+      "account_type": "service",
+      "active_from": "2024-06-01",
+      "active_to": "",
+      "counts": {
+        "create": 0,
+        "modify": 0,
+        "delete": 0,
+        "sign": 0,
+        "login": 0,
+        "logout": 0,
+        "failed_login": 0,
+        "view": 16
+      },
+      "rules": []
+    },
+    {
+      "user_id": "u.demo09",
+      "display_name": "Demo User Nine",
+      "account_type": "named",
+      "active_from": "2025-01-06",
+      "active_to": "2026-02-15",
+      "counts": {
+        "create": 0,
+        "modify": 0,
+        "delete": 0,
+        "sign": 0,
+        "login": 0,
+        "logout": 0,
+        "failed_login": 0,
+        "view": 1
+      },
+      "rules": [
+        "ACC004"
+      ]
+    },
+    {
+      "user_id": "u.demo99",
+      "display_name": "",
+      "account_type": "(not in list)",
+      "active_from": "",
+      "active_to": "",
+      "counts": {
+        "create": 0,
+        "modify": 0,
+        "delete": 0,
+        "sign": 0,
+        "login": 0,
+        "logout": 0,
+        "failed_login": 0,
+        "view": 1
+      },
+      "rules": [
+        "ACC001"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "file": "audit.csv",
+      "row": 20,
+      "rule": "ACC003",
+      "severity": "WARN",
+      "message": "u.demo08 is on WS-DEMO-08 and WS-DEMO-02 at the same time for 30 min from 2026-03-04T09:00"
+    },
+    {
+      "file": "audit.csv",
+      "row": 35,
+      "rule": "ACC002",
+      "severity": "ERROR",
+      "message": "generic account admin01 does modify on BR-DEMO-0002"
+    },
+    {
+      "file": "audit.csv",
+      "row": 54,
+      "rule": "ACC001",
+      "severity": "ERROR",
+      "message": "user u.demo99 is not in the user list"
+    },
+    {
+      "file": "audit.csv",
+      "row": 77,
+      "rule": "ACC004",
+      "severity": "ERROR",
+      "message": "u.demo09 acts on 2026-03-10, after active_to 2026-02-15"
+    },
+    {
+      "file": "audit.csv",
+      "row": 92,
+      "rule": "ACC005",
+      "severity": "WARN",
+      "message": "5 failed logins for u.demo05 within 10 min"
+    }
+  ],
+  "summary": {
+    "errors": 3,
+    "warnings": 2,
+    "skipped": []
+  }
+}

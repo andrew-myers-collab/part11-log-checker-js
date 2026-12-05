@@ -1,0 +1,5 @@
+user_id,display_name,account_type,active_from,active_to
+u.edge01,Edge User One,named,2025-01-01,
+u.edge02,Edge User Two,named,2026-03-03,
+u.edge03,Edge User Three,named,2025-01-01,
+u.edge01,Edge User One Again,named,2025-01-01,2026-03-01

@@ -1,0 +1,4 @@
+Accounts: 2 (2 in the user list); rules ACC001-ACC005
+  u.clean01  named         create=1 modify=1 login=1 logout=1
+  u.clean02  named         sign=1
+0 errors, 0 warnings
